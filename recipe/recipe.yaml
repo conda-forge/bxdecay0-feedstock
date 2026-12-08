@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.2.1"
+  version: "1.2.2"
 
 package:
   name: bxdecay0
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://github.com/BxCppDev/bxdecay0/archive/${{ version }}.tar.gz
-  sha256: b6b62b1ce136e1f8241a863d7c36cf06e9a2ef16f9c59105bdd9aeedc26816b3
+  sha256: 1874a1e2e50ee99a8a77f8c55297187fd8c07fa146a4f2237a5ffa36584a2454
 
 build:
-  number: 1
+  number: 0
   skip: win
   python:
     skip_pyc_compilation:

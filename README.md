@@ -62,17 +62,17 @@ Current build status
                 </a>
               </td>
             </tr><tr>
-              <td>osx_64_clhep2.4.7.1geant411.3.2</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=26917&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/bxdecay0-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_clhep2.4.7.1geant411.3.2" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
               <td>osx_64_clhep2.4.7.2geant411.4.3</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=26917&branchName=main">
                   <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/bxdecay0-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_clhep2.4.7.2geant411.4.3" alt="variant">
+                </a>
+              </td>
+            </tr><tr>
+              <td>osx_64_clhep2.4.7.2geant411.5.0</td>
+              <td>
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=26917&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/bxdecay0-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_clhep2.4.7.2geant411.5.0" alt="variant">
                 </a>
               </td>
             </tr><tr>
@@ -83,17 +83,17 @@ Current build status
                 </a>
               </td>
             </tr><tr>
-              <td>osx_arm64_clhep2.4.7.1geant411.3.2</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=26917&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/bxdecay0-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_clhep2.4.7.1geant411.3.2" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
               <td>osx_arm64_clhep2.4.7.2geant411.4.3</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=26917&branchName=main">
                   <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/bxdecay0-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_clhep2.4.7.2geant411.4.3" alt="variant">
+                </a>
+              </td>
+            </tr><tr>
+              <td>osx_arm64_clhep2.4.7.2geant411.5.0</td>
+              <td>
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=26917&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/bxdecay0-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_clhep2.4.7.2geant411.5.0" alt="variant">
                 </a>
               </td>
             </tr>

@@ -12,7 +12,7 @@ source:
   sha256: 1874a1e2e50ee99a8a77f8c55297187fd8c07fa146a4f2237a5ffa36584a2454
 
 build:
-  number: 0
+  number: 1
   skip: win
   python:
     skip_pyc_compilation:
